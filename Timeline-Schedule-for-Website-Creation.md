@@ -1,0 +1,30 @@
+# Week One
+### Project Planning:
+
+- Define website topic and purpose
+- Identify target audience
+- Write a project brief or proposal
+- Set goals and success criteria
+
+# Week Two
+### Research and Content Planning:
+
+- Research similar websites
+- Plan main content and features
+- Sketch rough layout (wireframe)
+- Decide on colors, fonts, and images
+
+# Week Three
+### Learn HTML, CSS:
+
+- Practice basic HTML in CodeHS
+- Practice basic CSS in CodeHS
+- Build the structure (headings, paragraphs, images, links)
+- Create your homepage layout
+
+# Week Four
+### Learn HTML, CSS:
+
+- Pra
+
+
