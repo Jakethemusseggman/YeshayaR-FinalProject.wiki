@@ -1,10 +1,8 @@
 v0.6
 
-'''
-<!DOCTYPE html>
-<html>
-    <head>
-        <title> The Ocean Problem </title>
+
+
+
         <meta charset = "UTF-8">
         <meta name = "viewport" content = "width = device-width, initial-scale = 1 ">
         <style>
