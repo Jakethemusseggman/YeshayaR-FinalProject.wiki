@@ -19,8 +19,6 @@
 
 - Practice basic HTML, JavaScript in CodeHS, and other sources
 - Practice basic CSS in CodeHS
-- Build the structure (headings, paragraphs, images, links)
-- Create your homepage layout
 
 # Week Four
 ### Learn HTML, CSS:
@@ -28,5 +26,10 @@
 - Practice basic HTML, JavaScript in CodeHS, and other sources
 - Practice basic CSS in CodeHS
 - Essentially the same for Week Three
+
+# Week Five
+### Build Website Layout:
+
+- Create a mockup or prototype on Wix or Photoshop
 
 
