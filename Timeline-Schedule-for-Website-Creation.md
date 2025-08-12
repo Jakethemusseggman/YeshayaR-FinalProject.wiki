@@ -25,6 +25,8 @@
 # Week Four
 ### Learn HTML, CSS:
 
-- Pra
+- Practice basic HTML in CodeHS
+- Practice basic CSS in CodeHS
+- Essentially the same for Week Three
 
 
