@@ -1,6 +1,6 @@
 v0.6
 
-'''html, css
+
 <!DOCTYPE html>
 <html>
     <head>
@@ -62,4 +62,4 @@ v0.6
 
         </body>
 </html>
-'''
+
