@@ -30,6 +30,6 @@
 # Week Five
 ### Build Website Layout:
 
-- Create a mockup or prototype on Wix or Photoshop
-
+- Create a mockup or prototype on Wix or Photoshop (Some website)
+- 
 
