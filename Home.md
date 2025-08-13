@@ -8,6 +8,7 @@ Website briefing:
 
 # Standard Links:
 
-**AS91893** _Use advanced techniques to develop a digital media outcome_: https://www.nzqa.govt.nz/nqfdocs/ncea-resource/achievements/2019/as91893.pdf
+**AS91893** _Use advanced techniques to develop a digital media outcome_: [Link](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/achievements/2019/as91893.pdf
+)
 
-**AS91897** _Use advanced processes to develop a digital technologies outcome_: https://www.nzqa.govt.nz/nqfdocs/ncea-resource/achievements/2019/as91897.pdf
+**AS91897** _Use advanced processes to develop a digital technologies outcome_: [Link](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/achievements/2019/as91897.pdf)
