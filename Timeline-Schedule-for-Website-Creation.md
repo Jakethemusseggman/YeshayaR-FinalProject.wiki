@@ -31,5 +31,28 @@
 ### Build Website Layout:
 
 - Create a mockup or prototype on Wix or Photoshop (Some website)
-- 
+
+# Week Six 
+### Version Control with Git & GitHub:
+
+- Basics of Git, GitHub setup, commits, pushes
+- Track your code changes and host your project repo
+- Upload your website code to GitHub
+
+# Week Seven 
+### Build Your Website Structure & Content:
+
+- Organize files, create navigation menus
+- Start building your actual website’s multi-page structure
+
+# Week Eight 
+### Add Advanced Features & Polish
+
+- Forms, animations, transitions, accessibility basics
+- Enhance UX/UI, add final content
+
+# Week Ten 
+### Review & Optimize:
+
+- Improve website, add new features
 
