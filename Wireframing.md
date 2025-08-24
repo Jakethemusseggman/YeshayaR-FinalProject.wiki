@@ -2,4 +2,4 @@ A wireframe is a basic visual guide, like a blueprint, that outlines the structu
 
 First content section of page:
 
-<img width="824" height="508" alt="image" src="https://github.com/user-attachments/assets/ae4f46f8-c358-497c-9419-0ffeb66140cc" />
+<img width="815" height="502" alt="image" src="https://github.com/user-attachments/assets/96196399-8969-448e-abfa-80644b35b783" />
