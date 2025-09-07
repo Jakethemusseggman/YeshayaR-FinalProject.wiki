@@ -1,0 +1,13 @@
+## Images:
+
+### img-one;
+Jonathan Ching
+*Published on September 15, 2018
+*SONY, ILCE-7M2
+*Free to use under the [Unsplash License](https://unsplash.com/license)
+
+## Background Images:
+
+## Sources:
+
+## Learning Resources;
