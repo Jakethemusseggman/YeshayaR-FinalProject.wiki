@@ -7,3 +7,11 @@ _Small Menu #1:_
 _Menu #1:_
 
 <img width="906" height="563" alt="image" src="https://github.com/user-attachments/assets/6875e5d3-8037-4012-8f2b-59eb608b420e" />
+
+_Small Menu #2:_
+
+<img width="1042" height="643" alt="image" src="https://github.com/user-attachments/assets/80174c83-c7e1-42e3-8c29-96b815ad799e" />
+
+_Menu #2:_
+
+<img width="1041" height="644" alt="image" src="https://github.com/user-attachments/assets/f2daed38-ec16-4dee-ac2a-365ec5f473a8" />
