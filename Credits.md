@@ -10,4 +10,4 @@ Photographer: Jonathan Ching
 
 ## Sources:
 
-## Learning Resources;
+## Learning Resources:
