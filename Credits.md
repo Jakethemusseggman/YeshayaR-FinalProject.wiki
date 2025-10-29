@@ -11,3 +11,9 @@ Photographer: Jonathan Ching
 ## Sources:
 
 ## Learning Resources:
+
+### W3Schools
+[_link_](https://www.w3schools.com/)
+
+### Stack Overflow
+[_link_](https://stackoverflow.com/questions)
