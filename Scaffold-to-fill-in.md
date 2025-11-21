@@ -20,6 +20,7 @@ I wrote my code in CodeHS and I found it quite helpful as it let me run my code 
 ## Data Testing and Integrity
 
 ### W3Schools HTML and CSS Validator
+#### Ocean Plastics Pollution Page 1:
 
 <img width="1776" height="658" alt="image" src="https://github.com/user-attachments/assets/6acfe40f-ace0-4a9b-91e8-c740f350d0dc" />
 
@@ -29,6 +30,10 @@ The HTML validator found 3 warnings and 1 error.
 <img width="1872" height="541" alt="image" src="https://github.com/user-attachments/assets/2cd12efd-76b3-40b7-bd87-aa17c4546f7b" />
 
 The CSS validator found only 3 warnings but 0 errors.
+
+#### Ocean Plastics Resource Page:
+
+
 
 ### Testing and accessibility
 #### Ocean Plastics Pollution Page 1:
