@@ -122,6 +122,20 @@ The CSS validator found only 2 warnings but 0 errors.
 
 ### Relevant Implication 1
 
+#### Increased Plastic Production
+
+Description:
+Global plastic production has surged dramatically, largely driven by the demand for single-use plastics such as food packaging and containers. This rapid increase outpaces the development of adequate waste management and recycling systems worldwide.
+
+#### Ineffective Waste Management
+
+Description:
+A significant portion of plastic waste is mismanaged, either ending up in landfills, incinerated, or leaking into natural environments like oceans. Recycling rates remain very low globally, aggravating the pollution problem.
+
+#### Environmental and Health Impacts
+
+Description:
+Plastic pollution leads to detrimental effects on wildlife, ecosystems, and potentially human health, including ingestion by marine animals, toxic chemical leaching, and greenhouse gas emissions from plastic production and degradation.
 
 ### Relevant implication 2
 
