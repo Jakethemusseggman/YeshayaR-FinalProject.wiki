@@ -1,13 +1,21 @@
 # Achieve
 
 ## Using appropriate tools:
-[We are going to list and briefly explain each tool]
+### W3Schools:
+W3Schools is a free online platform for learning web development and programming through tutorial, references, and interactive examples.
 
-### Version Control
-[XXX] what you used how; how it helped
+### Youtube:
+Watching certain tutorials on coding such as; https://www.youtube.com/watch?v=jEuvbVVkcT0, https://www.youtube.com/watch?v=f3uCSh6LIY0, etc.
+Youtube also helped when it came to learning more about Github and how it works.
 
-### Programming Environment
-[XXX] overview CodeHS
+### ChatGPT:
+ChatGPT would be used in order to help create a timeline to follow for the construction proccess for my digital outcome. ChatGPT also gave me some good sources to learn web design from aswell.
+
+### Version Control:
+For version control I simply used a manual versioning system. Each time I made major changes to my HTML or CSS, I'd save a new copy with a version number such as, v0.2 v0.45 v0.6 etc. Doing this helped me keep track of my progress, and if something were to break I'd used an earlier version. It also kept everything organized for later updates.
+
+### Programming Environment:
+I wrote my code in CodeHS and I found it quite helpful as it let me run my code in the browser, had built in error checking and it would also provide a variety of courses to learn from.
 
 ## Data Testing and Integrity
 
