@@ -71,6 +71,7 @@ The CSS validator found only 2 warnings but 0 errors.
 
 
 ## Using relevant conventions
+#### Ocean Plastics Pollution Page 1:
 | HTML Element    | Purpose                                  | Example Usage                          |
 |-----------------|------------------------------------------|--------------------------------------|
 | `<!DOCTYPE html>` | Declare document type (HTML5)           | `<!DOCTYPE html>`                     |
@@ -90,6 +91,29 @@ The CSS validator found only 2 warnings but 0 errors.
 | `<footer>`       | Footer content                         | `<footer> ... </footer>`               |
 | `alt` attribute  | Alternative text for images (accessibility) | `<img src="image.jpg" alt="Description">` |
 | ARIA attributes  | Accessibility enhancement                | `aria-label`, `aria-expanded`, etc.    |
+
+#### Ocean Plastics Resources Page:
+
+| Section / Selector        | Purpose / Content                                                    | Key CSS Properties / Styling Highlights                                            |
+|---------------------------|--------------------------------------------------------------------|------------------------------------------------------------------------------------|
+| `body, html`              | Base page setup: full height, font, background image               | `margin:0; padding:0; height:100%; font-family: Montserrat; scroll-behavior: smooth; background: url(...)` |
+| `.background::before`     | Dark semi-transparent overlay over background image                | `position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.4); z-index: -1`      |
+| `.tint`                   | Gradient tint overlay for better text visibility                   | `background: linear-gradient(180deg, rgba(0,0,0,0.6), transparent 100%)`            |
+| `<nav>`                   | Navigation bar container                                            | `display: flex; justify-content: space-between; align-items: center; padding: 15px 30px;`               |
+| `.navigation-bar`         | Website title                                                      | `color: white;`                                                                     |
+| `nav ul`                  | Navigation menu (horizontal list)                                  | `list-style: none; display: flex; gap: 20px; margin: 0; padding: 0;`                  |
+| `nav ul li a`             | Navigation links                                                   | `color: white; font-weight: bold; font-size: 13px; text-decoration: none; transition: 0.5s;`           |
+| `nav ul li a:hover`       | Link hover effect                                                  | `color: rgb(173, 216, 230);`                                                        |
+| `.introduction`           | Intro section container with background gradient and shadow      | `width: 75%; height: 300px; margin: auto; border-radius: 15px; box-shadow: 0 4px 30px rgba(0,0,0,0.5); background: linear-gradient(to top, rgb(44,62,80) 70%, white 30%)` |
+| `.introduction h1`        | Large centered heading                                            | `text-align: center; font-size: 70px; padding: 5px; color: inherit;`                 |
+| `.introduction p`         | Intro paragraph text                                              | `color: white; font-weight: bold; width: 1000px; margin: auto; margin-top: -70px; padding: 40px; text-align: center;` |
+| `.anchor-links`           | Container for resource links with flexbox layout                  | `display: flex; justify-content: center; align-items: center; gap: 30px; margin-top: 40px; flex-wrap: wrap;` |
+| `.anchor-links a`         | Styled anchor buttons/links with glass effect                      | `width: 300px; height: 40px; border-radius: 30px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(16px); color: white; display: flex; justify-content: center; align-items: center; text-decoration: none; transition: 0.5s; box-shadow: 0 4px 30px rgba(0,0,0,0.5);` |
+| `.anchor-links a:hover`   | Hover effect on anchor links                                      | `background: rgba(200, 200, 200, 0.08); border: 1px solid white; backdrop-filter: blur(40px);`        |
+| `.images`                 | Section container for image credits                               | `background: white; height: 700px; margin-top: 460px;`                                  |
+| `.images h1`              | Heading inside images section                                     | `text-align: center; padding: 20px;`                                                  |
+| `.img`                    | Styling for images                                                | `width: 500px; border-radius: 15px; box-shadow: 0 4px 30px rgba(0,0,0,0.5), inset 0 0 0 1px rgba(255,255,255,0.15);` |
+| `.img-one`                | Container for a single image and its credits                      | No extra CSS beyond `.img` styling                                                    |
 
 
 ## Relevant Implications
