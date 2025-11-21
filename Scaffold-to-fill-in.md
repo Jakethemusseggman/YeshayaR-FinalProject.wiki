@@ -77,7 +77,7 @@ The CSS validator found only 2 warnings but 0 errors.
 | `<html lang="en">` | Root element with language attribute    | `<html lang="en">`                    |
 | `<head>`         | Metadata, title, links to CSS/fonts      | `<head> ... </head>`                  |
 | `<meta charset="UTF-8">` | Character encoding                   | `<meta charset="UTF-8">`              |
-| `<meta name="viewport" content="width=device-width, initial-scale=1.0">` | Responsive design | `<meta name="viewport" content="width=device-width, initial-scale=1.0">` |
+| `<meta name="viewport" content="width=device-width, initial-scale=1.0">` | Responsive design, though still iffy | `<meta name="viewport" content="width=device-width, initial-scale=1.0">` |
 | `<title>`        | Page title                              | `<title>Page Title</title>`           |
 | `<link>`         | Link to stylesheets or fonts            | `<link rel="stylesheet" href="styles.css">` |
 | `<body>`         | Visible content of the page             | `<body> ... </body>`                   |
