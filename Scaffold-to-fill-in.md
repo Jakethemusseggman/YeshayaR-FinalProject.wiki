@@ -124,18 +124,21 @@ The CSS validator found only 2 warnings but 0 errors.
 
 #### Increased Plastic Production
 
-Description:
 Global plastic production has surged dramatically, largely driven by the demand for single-use plastics such as food packaging and containers. This rapid increase outpaces the development of adequate waste management and recycling systems worldwide.
+
+On my website, this highlights the urgency and scale of the plastic pollution crisis. It explains why educating visitors on government actions and environmental impacts is vital to fostering awareness and encouraging change.
 
 #### Ineffective Waste Management
 
-Description:
 A significant portion of plastic waste is mismanaged, either ending up in landfills, incinerated, or leaking into natural environments like oceans. Recycling rates remain very low globally, aggravating the pollution problem.
+
+This underscores the importance of presenting reliable data and resources on waste management challenges. The website aims to provide insights into these issues and highlight efforts to improve recycling and reduce ocean pollution, motivating informed community engagement.
 
 #### Environmental and Health Impacts
 
-Description:
 Plastic pollution leads to detrimental effects on wildlife, ecosystems, and potentially human health, including ingestion by marine animals, toxic chemical leaching, and greenhouse gas emissions from plastic production and degradation.
+
+This drives the site’s focus on the consequences of plastic pollution. By explaining these impacts clearly, the website educates users on why reducing plastic use and supporting sustainable policies matters for both nature and society.
 
 ### Relevant implication 2
 
