@@ -162,3 +162,8 @@ This drives the site’s focus on the consequences of plastic pollution. By expl
 <img width="1904" height="700" alt="image" src="https://github.com/user-attachments/assets/e5395e8d-c0dc-4d9f-b701-0e9797bbd78f" />
 <img width="551" height="662" alt="image" src="https://github.com/user-attachments/assets/873b1f25-7dec-4da2-bbab-8fdf19532e1a" />
 <img width="134" height="98" alt="image" src="https://github.com/user-attachments/assets/7c958ef7-1787-42b0-8e8f-e7ed9dcb74ad" />
+
+### Graph not showing:
+<img width="1035" height="772" alt="Screenshot 2025-11-21 171946" src="https://github.com/user-attachments/assets/f6c364b1-b6d7-448f-ae30-59aac7bd21fa" />
+<img width="433" height="154" alt="Screenshot 2025-11-21 172634" src="https://github.com/user-attachments/assets/ed7310fe-3839-408e-a1a9-fd34864d47b0" />
+<img width="407" height="106" alt="Screenshot 2025-11-21 172649" src="https://github.com/user-attachments/assets/2a3d6c76-0a60-48cd-b844-eb13e7e32ba0" />
