@@ -31,7 +31,54 @@ The HTML validator found 3 warnings and 1 error.
 The CSS validator found only 3 warnings but 0 errors.
 
 ### Testing and accessibility
+<html>
+<body>
+<!--StartFragment--><div ccp_infra_version='3' ccp_infra_timestamp='1763694965714' ccp_infra_user_hash='2205508256' ccp_infra_copy_id='657619d9-3f2d-47cf-b546-f842f16d3602' data-ccp-timestamp='1763694965714'><html><head><meta name=ProgId content=Excel.Sheet><meta name=Generator content="Microsoft Excel 15"><style>table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl64
+	{font-weight:700;}
+</style></head><body link="#467886" vlink="#96607D">
+Test | What I Did | Expected Result | Actual Result | Pass/Fail
+-- | -- | -- | -- | --
+HTML Validation | Pasted code into W3C Markup Validator | No errors | Some errors (invalid URL “Link”, nav/li structure issues) | Fail
+  |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+CSS Validation | Used W3C CSS Validator | No errors | Warnings about vendor prefixes + fixed layout sizes | Pass
+Navigation links | Clicked all nav items | All links should work | Dummy links don’t go anywhere | Pass
+Image loading | Opened page | All images load | All images load correctly | Pass
+Responsive layout | Resized browser window | All sections adjust | Several sections overflow (FAQ, graph, footer) | Fail
+FAQ dropdown | Clicked questions | Answers open/close | Works, but icon does not change properly | Fail
+Accessibility — alt text | Checked all images | All have alt text | Most images have alt text except background images | Pass
+Accessibility — contrast | Checked text on backgrounds | Text is readable | Some light text over images reduces readability | Fail
+JavaScript functionality | Tested graph + FAQ | Should display chart and open FAQ | Both work properly | Pass
 
+</body></html></div><!--EndFragment-->
+</body>
+</html>
 
 ## Using relevant conventions
 structure, layout, html --- check chatgpt to help
