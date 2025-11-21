@@ -1,7 +1,7 @@
 # Achieve
 
 ## Using appropriate tools:
-[We areg going to list and briefly explain each tool]
+[We are going to list and briefly explain each tool]
 
 ### Version Control
 [XXX] what you used how; how it helped
