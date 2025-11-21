@@ -33,11 +33,13 @@ The CSS validator found only 3 warnings but 0 errors.
 
 #### Ocean Plastics Resource Page:
 
+<img width="1802" height="321" alt="image" src="https://github.com/user-attachments/assets/4f1c237e-2207-4c45-a037-b7c79a82a825" />
 
+The HTML validator found only 2 warnings but 0 errors.
 
 <img width="1869" height="142" alt="image" src="https://github.com/user-attachments/assets/2f441761-a8c2-4ec4-8c0a-0b970d869202" />
 
-The CSS validator found only 2 warnings.
+The CSS validator found only 2 warnings but 0 errors.
 
 
 ### Testing and accessibility
