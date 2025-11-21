@@ -45,6 +45,17 @@ The CSS validator found only 3 warnings but 0 errors.
 | JavaScript functionality | Tested graph + FAQ           | Should display chart and open FAQ | Both work properly                                       | Pass      | None                                     |
 
 #### Ocean Plastics Resource Page:
+| Test                     | What I Did                     | Expected Result                          | Actual Result                                   | Pass/Fail | Fix/Notes                                      |
+|--------------------------|-------------------------------|----------------------------------------|------------------------------------------------|-----------|------------------------------------------------|
+| HTML Validation          | Pasted HTML into W3C Validator | No errors or warnings                  | Errors due to placeholder links (href="Link")  | Fail      | Replace "Link" with real URLs or "#" for dummy |
+| CSS Validation           | Validated linked CSS           | No errors or warnings                  | Minor warnings (vendor prefixes)                | Pass      | Warnings are acceptable                         |
+| Navigation links         | Clicked nav links              | Links work or are dummy (no broken links) | Links do not navigate anywhere (href="Link") | Pass/Fail | Intended as placeholders; use "#" or real URLs |
+| Image loading            | Opened page                   | Images load correctly                   | Image loads fine                                | Pass      | None                                           |
+| Image alt text           | Checked image alt attributes   | All images have descriptive alt text   | Alt text present                                | Pass      | Good for accessibility                          |
+| Text readability         | Checked contrast & font sizes  | Text is readable                        | Contrast good, font size legible                | Pass      | None                                           |
+| Responsive layout        | Resized browser                | Content adapts to screen size           | Works well, but fixed widths may cause issues  | Pass/Fail | Consider adding media queries for `.introduction p` width |
+| Anchor links styling     | Hovered over anchor links      | Links highlight on hover                 | Hover effect works well                          | Pass      | None                                           |
+| Semantic HTML            | Checked tag usage              | Use of headings, paragraphs, images     | Good use of semantic tags                        | Pass      | None                                           |
 
 
 ## Using relevant conventions
