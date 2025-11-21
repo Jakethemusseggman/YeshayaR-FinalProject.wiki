@@ -71,7 +71,26 @@ The CSS validator found only 2 warnings but 0 errors.
 
 
 ## Using relevant conventions
-structure, layout, html --- check chatgpt to help
+| HTML Element    | Purpose                                  | Example Usage                          |
+|-----------------|------------------------------------------|--------------------------------------|
+| `<!DOCTYPE html>` | Declare document type (HTML5)           | `<!DOCTYPE html>`                     |
+| `<html lang="en">` | Root element with language attribute    | `<html lang="en">`                    |
+| `<head>`         | Metadata, title, links to CSS/fonts      | `<head> ... </head>`                  |
+| `<meta charset="UTF-8">` | Character encoding                   | `<meta charset="UTF-8">`              |
+| `<meta name="viewport" content="width=device-width, initial-scale=1.0">` | Responsive design | `<meta name="viewport" content="width=device-width, initial-scale=1.0">` |
+| `<title>`        | Page title                              | `<title>Page Title</title>`           |
+| `<link>`         | Link to stylesheets or fonts            | `<link rel="stylesheet" href="styles.css">` |
+| `<body>`         | Visible content of the page             | `<body> ... </body>`                   |
+| `<header>`       | Intro or header content                  | `<header><h1>Site Title</h1></header>` |
+| `<nav>`          | Navigation menus                        | `<nav><ul><li><a href="#">Link</a></li></ul></nav>` |
+| `<main>`         | Main page content                       | `<main> ... </main>`                   |
+| `<section>`      | Thematic content grouping                | `<section id="about"> ... </section>` |
+| `<article>`      | Independent content block (e.g., post)  | `<article> ... </article>`             |
+| `<aside>`        | Sidebar or complementary content        | `<aside> ... </aside>`                 |
+| `<footer>`       | Footer content                         | `<footer> ... </footer>`               |
+| `alt` attribute  | Alternative text for images (accessibility) | `<img src="image.jpg" alt="Description">` |
+| ARIA attributes  | Accessibility enhancement                | `aria-label`, `aria-expanded`, etc.    |
+
 
 ## Relevant Implications
 
