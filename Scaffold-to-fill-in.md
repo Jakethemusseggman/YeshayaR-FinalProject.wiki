@@ -31,6 +31,7 @@ The HTML validator found 3 warnings and 1 error.
 The CSS validator found only 3 warnings but 0 errors.
 
 ### Testing and accessibility
+#### Ocean Plastics Pollution Page 1:
 | Test                | What I Did                     | Expected Result                     | Actual Result                                            | Pass/Fail |How to Fix                                      |
 |---------------------|-------------------------------|-----------------------------------|----------------------------------------------------------|-----------|------------------------------------------|
 | HTML Validation     | Pasted code into W3C Markup Validator | No errors                        | Some errors (invalid URL “Link”, nav/li structure issues) | Fail      | Update links to `#`, corrected `<nav>` structure |
@@ -42,6 +43,8 @@ The CSS validator found only 3 warnings but 0 errors.
 | Accessibility — alt text | Checked all images           | All have alt text                 | Most images have alt text except background images       | Pass      | Backgrounds don’t need alt                 |
 | Accessibility — contrast | Checked text on backgrounds   | Text is readable                  | Some light text over images reduces readability          | Fail      | Increase contrast or tint                  |
 | JavaScript functionality | Tested graph + FAQ           | Should display chart and open FAQ | Both work properly                                       | Pass      | None                                     |
+
+#### Ocean Plastics Resource Page:
 
 
 ## Using relevant conventions
