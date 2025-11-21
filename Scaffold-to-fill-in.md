@@ -35,6 +35,11 @@ The CSS validator found only 3 warnings but 0 errors.
 
 
 
+<img width="1869" height="142" alt="image" src="https://github.com/user-attachments/assets/2f441761-a8c2-4ec4-8c0a-0b970d869202" />
+
+The CSS validator found only 2 warnings.
+
+
 ### Testing and accessibility
 #### Ocean Plastics Pollution Page 1:
 | Test                | What I Did                     | Expected Result                     | Actual Result                                            | Pass/Fail |How to Fix                                      |
