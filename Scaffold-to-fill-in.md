@@ -20,10 +20,13 @@ I wrote my code in CodeHS and I found it quite helpful as it let me run my code 
 ## Data Testing and Integrity
 
 ### W3Schools HTML and CSS Validator
-Run the site and validate (paste validation results etc
+
+<img width="1776" height="658" alt="image" src="https://github.com/user-attachments/assets/6acfe40f-ace0-4a9b-91e8-c740f350d0dc" />
+
+The validator found 3 warnings and 1 error.
 
 ### Testing and accessibility
-Please validate, pick out bugs etc -  a testing table [XLS]
+
 
 ## Using relevant conventions
 structure, layout, html --- check chatgpt to help
