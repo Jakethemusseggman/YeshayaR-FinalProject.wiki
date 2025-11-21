@@ -31,24 +31,19 @@ The HTML validator found 3 warnings and 1 error.
 The CSS validator found only 3 warnings but 0 errors.
 
 ### Testing and accessibility
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Test | What I Did | Expected Result | Actual Result | Pass/Fail | Fix
--- | -- | -- | -- | -- | --
-HTML Validation | Pasted code into W3C Markup Validator | No errors | Some errors (invalid URL “Link”, nav/li structure issues) | Fail | Updated links to #, corrected <nav> structure
-CSS Validation | Used W3C CSS Validator | No errors | Warnings about vendor prefixes + fixed layout sizes | Pass | Not required; vendor warnings acceptable
-Navigation links | Clicked all nav items | All links should work | Dummy links don’t go anywhere | Pass | Intentional (no additional pages)
-Image loading | Opened page | All images load | All images load correctly | Pass | None
-Responsive layout | Resized browser window | All sections adjust | Several sections overflow (FAQ, graph, footer) | Fail | Needs more media queries
-FAQ dropdown | Clicked questions | Answers open/close | Works, but icon does not change properly | Fail | Adjust JavaScript or CSS
-Accessibility — alt text | Checked all images | All have alt text | Most images have alt text except background images | Pass | Backgrounds don’t need alt
-Accessibility — contrast | Checked text on backgrounds | Text is readable | Some light text over images reduces readability | Fail | Increase contrast or tint
-JavaScript functionality | Tested graph + FAQ | Should display chart and open FAQ | Both work properly | Pass | None
+| Test                | What I Did                     | Expected Result                     | Actual Result                                            | Pass/Fail | Fix                                      |
+|---------------------|-------------------------------|-----------------------------------|----------------------------------------------------------|-----------|------------------------------------------|
+| HTML Validation     | Pasted code into W3C Markup Validator | No errors                        | Some errors (invalid URL “Link”, nav/li structure issues) | Fail      | Updated links to `#`, corrected `<nav>` structure |
+| CSS Validation      | Used W3C CSS Validator         | No errors                        | Warnings about vendor prefixes + fixed layout sizes      | Pass      | Not required; vendor warnings acceptable  |
+| Navigation links    | Clicked all nav items          | All links should work             | Dummy links don’t go anywhere                             | Pass      | Intentional (no additional pages)          |
+| Image loading       | Opened page                   | All images load                   | All images load correctly                                | Pass      | None                                     |
+| Responsive layout   | Resized browser window        | All sections adjust               | Several sections overflow (FAQ, graph, footer)           | Fail      | Needs more media queries                   |
+| FAQ dropdown        | Clicked questions             | Answers open/close                | Works, but icon does not change properly                  | Fail      | Adjust JavaScript or CSS                   |
+| Accessibility — alt text | Checked all images           | All have alt text                 | Most images have alt text except background images       | Pass      | Backgrounds don’t need alt                 |
+| Accessibility — contrast | Checked text on backgrounds   | Text is readable                  | Some light text over images reduces readability          | Fail      | Increase contrast or tint                  |
+| JavaScript functionality | Tested graph + FAQ           | Should display chart and open FAQ | Both work properly                                       | Pass      | None                                     |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+
 ## Using relevant conventions
 structure, layout, html --- check chatgpt to help
 
