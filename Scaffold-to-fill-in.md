@@ -23,7 +23,12 @@ I wrote my code in CodeHS and I found it quite helpful as it let me run my code 
 
 <img width="1776" height="658" alt="image" src="https://github.com/user-attachments/assets/6acfe40f-ace0-4a9b-91e8-c740f350d0dc" />
 
-The validator found 3 warnings and 1 error.
+The HTML validator found 3 warnings and 1 error.
+
+<img width="1854" height="181" alt="image" src="https://github.com/user-attachments/assets/a3603f64-47ad-4063-b640-2b3be4a5a5f3" />
+<img width="1872" height="541" alt="image" src="https://github.com/user-attachments/assets/2cd12efd-76b3-40b7-bd87-aa17c4546f7b" />
+
+The CSS validator found only 3 warnings but 0 errors.
 
 ### Testing and accessibility
 
