@@ -31,9 +31,9 @@ The HTML validator found 3 warnings and 1 error.
 The CSS validator found only 3 warnings but 0 errors.
 
 ### Testing and accessibility
-| Test                | What I Did                     | Expected Result                     | Actual Result                                            | Pass/Fail | Fix                                      |
+| Test                | What I Did                     | Expected Result                     | Actual Result                                            | Pass/Fail |How to Fix                                      |
 |---------------------|-------------------------------|-----------------------------------|----------------------------------------------------------|-----------|------------------------------------------|
-| HTML Validation     | Pasted code into W3C Markup Validator | No errors                        | Some errors (invalid URL “Link”, nav/li structure issues) | Fail      | Updated links to `#`, corrected `<nav>` structure |
+| HTML Validation     | Pasted code into W3C Markup Validator | No errors                        | Some errors (invalid URL “Link”, nav/li structure issues) | Fail      | Update links to `#`, corrected `<nav>` structure |
 | CSS Validation      | Used W3C CSS Validator         | No errors                        | Warnings about vendor prefixes + fixed layout sizes      | Pass      | Not required; vendor warnings acceptable  |
 | Navigation links    | Clicked all nav items          | All links should work             | Dummy links don’t go anywhere                             | Pass      | Intentional (no additional pages)          |
 | Image loading       | Opened page                   | All images load                   | All images load correctly                                | Pass      | None                                     |
