@@ -142,12 +142,16 @@ This drives the site’s focus on the consequences of plastic pollution. By expl
 
 ### Relevant implication 2
 
+### Ending Product:
+<img width="1901" height="925" alt="Screenshot 2025-11-21 165719" src="https://github.com/user-attachments/assets/8a3a34a8-c0dd-42f3-b465-bd404ab1dcc8" />
 
-* SCREENSHOTS of website complete
-* SCREENSHOTS of testing / trialling
+<img width="1903" height="926" alt="Screenshot 2025-11-21 165737" src="https://github.com/user-attachments/assets/a2a2694a-3bfc-43e5-9b42-e5082866a304" />
 
+<img width="1904" height="927" alt="Screenshot 2025-11-21 165750" src="https://github.com/user-attachments/assets/dae9365e-8f15-43db-b483-611100692e26" />
 
+<img width="1902" height="931" alt="Screenshot 2025-11-21 165810" src="https://github.com/user-attachments/assets/c0419562-509a-48fa-806c-28f1dde29948" />
 
+### Ending Product:
+<img width="1903" height="939" alt="Screenshot 2025-11-21 170108" src="https://github.com/user-attachments/assets/b7981668-2660-4d77-a454-c5a139ee7112" />
 
-
-
+<img width="1902" height="691" alt="Screenshot 2025-11-21 170126" src="https://github.com/user-attachments/assets/e03c350e-ac64-4519-ac8c-c5a699193b32" />
