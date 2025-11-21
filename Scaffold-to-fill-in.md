@@ -159,6 +159,6 @@ This drives the site’s focus on the consequences of plastic pollution. By expl
 ## Testing:
 
 <img width="1904" height="700" alt="image" src="https://github.com/user-attachments/assets/e5395e8d-c0dc-4d9f-b701-0e9797bbd78f" />
-There was a big gap at the bottom of the screen that wasn't supposed to be there. Found out that this was the reason:
+### There was a big gap at the bottom of the screen that wasn't supposed to be there. Found out that this was the reason:
 <img width="551" height="662" alt="image" src="https://github.com/user-attachments/assets/873b1f25-7dec-4da2-bbab-8fdf19532e1a" />
 <img width="134" height="98" alt="image" src="https://github.com/user-attachments/assets/7c958ef7-1787-42b0-8e8f-e7ed9dcb74ad" />
